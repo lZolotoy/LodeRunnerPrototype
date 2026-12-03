@@ -1,0 +1,90 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio user files
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.ide
+
+# Visual Studio cache and generated files
+*.cache
+*.ilk
+*.iobj
+*.ipdb
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlog
+*.tmp
+*.vspscc
+*.vssscc
+*.scc
+_ReSharper*/
+*.DotSettings.user
+
+# .NET / NuGet
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+packages/
+!packages/build/
+*.nupkg
+*.snupkg
+
+# Publish output
+publish/
+PublishProfiles/*.pubxml.user
+*.publishsettings
+
+# Local demo videos
+videos/
+
+# Test and coverage output
+TestResults/
+*.trx
+coverage/
+coverage.*/
+*.coverage
+*.coveragexml
+
+# Installer / setup output
+*.msi
+*.msm
+*.msp
+*.wixpdb
+*.cab
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
